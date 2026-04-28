@@ -5,9 +5,9 @@
     "main": "index.js",
     "license": "MIT",
     "dependencies": {
-        "express": "~4.13.4",
+        "express": "~5.2.1",
         "parse-dashboard": "1.0.11",
-        "parse-server": "2.2.8"
+        "parse-server": "8.6.75"
     },
     "scripts": {
         "start": "node index.js --allowInsecureHTTP=1"
